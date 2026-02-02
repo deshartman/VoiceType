@@ -1,0 +1,26 @@
+{
+  "name": "voicetype",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Voice-to-text typing application with LLM-powered command processing",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "lint": "npm run lint --workspaces",
+    "dev:web": "npm run dev -w @voicetype/web",
+    "dev:desktop": "npm run dev -w @voicetype/desktop",
+    "build:web": "npm run build -w @voicetype/web",
+    "build:desktop": "npm run build -w @voicetype/desktop"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3",
+    "vitest": "^1.0.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
